@@ -1,0 +1,674 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.nav {
+    background-color: black;
+    height: 4rem;
+    padding: 0px 1rem;
+    display: flex;
+    align-items: center;
+    /* width:100%; */
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    min-height: 0rem;
+    ;
+}
+
+.player {
+    background-color: black;
+    height: 4.5rem;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    padding: 0.5rem;
+    justify-content:space-between;
+}
+
+.player-left {
+    display: flex;
+    justify-content: flex-start;
+    width: 14.5rem;
+    flex-grow: 0.3;
+}
+
+.song-icn {
+    height: 3.5rem;
+    width: 3.5rem;
+    border-radius: 0.3rem;
+}
+
+.song-about {
+    margin: 0rem 2rem 0rem 0.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.song-name {
+    text-decoration: none;
+    color: white;
+}
+
+.artist {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.left-plus {
+    color: rgba(255, 255, 255, 0.7);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.player-main {
+    flex-grow: 0.5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.icn-bar {
+    display: flex;
+    width: 20rem;
+    justify-content: center;
+}
+
+.icn-bar-icn {
+    margin: 0rem 0.5rem;
+    cursor: pointer;
+}
+
+.icn-bar-main {
+    flex-grow: 1.2;
+    text-align: center;
+}
+
+.play {
+    font-size: 2rem;
+    color: white;
+}
+
+.icn-bar-left {
+    flex-grow: 1;
+    text-align: right;
+    align-content: center;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.icn-bar-right {
+    flex-grow: 1;
+    text-align: left;
+    align-content: center;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.lower-player {
+    text-align: center;
+    align-content: center;
+    display: flex;
+    width: 100%;
+}
+
+.player-track {
+    flex-grow: 1;
+}
+
+.lower-player span {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: small;
+    margin: 0rem 0.5rem;
+}
+
+.player-track {
+    appearance: none;
+    background-color: rgba(255, 255, 255, 0.7);
+    height: 3px;
+    margin: 0.5rem;
+    border-radius: 2px;
+}
+
+.player-track::-webkit-slider-thumb {
+    appearance: none;
+    height: 15px;
+    width: 15px;
+    background: lightgreen;
+    border: 2px white solid;
+    border-radius: 50%;
+}
+
+.player-track.player-track::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+.player-right{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:2rem;
+    
+}
+.player-right-icn{
+    color:rgba(255, 255, 255, 0.7);
+    font-size:larger;
+    flex-grow:0.3;
+    margin:0rem 0.3rem;
+    cursor:pointer;
+}
+.volume-track {
+    appearance: none;
+    background-color: rgba(255, 255, 255, 0.7);
+    height: 3px;
+    margin: 0.5rem;
+    border-radius: 2px;
+}
+.volume-track::-webkit-slider-thumb {
+    appearance: none;
+    height: 15px;
+    width: 15px;
+    background: lightgreen;
+    border: 2px white solid;
+    border-radius: 50%;
+}
+.volume-track::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+.left-bar {
+    width: 4.5rem;
+    background-color: rgba(255, 255, 255, 0.085);
+    margin: 0.125rem 0.4rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.left-bar .head {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem;
+}
+
+.lib a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    height: 2.5rem;
+    display: inline-block;
+}
+
+.lib {
+    display: block;
+    margin: 0.5rem 0rem;
+}
+
+.lib span {
+    font-size: 2rem;
+    line-height: 2.5rem;
+}
+
+.add a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    display: block;
+}
+
+.add span {
+    font-size: 1.6rem;
+    line-height: 2.5rem;
+}
+
+.add {
+    height: 2.5rem;
+    width: 2.5rem;
+    text-align: center;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.125);
+    margin: 0.5rem 0rem;
+}
+
+.artist-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: auto;
+    flex: 1;
+}
+
+.artist-pic {
+    height: 4rem;
+    width: 4rem;
+    display: flex;
+    flex-shrink: 0;
+    margin: 0.2rem 0.1rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.4rem;
+}
+
+.artist-pic a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.artist-pic img {
+    height: 3rem;
+    width: 3rem;
+    border-radius: 50%;
+}
+
+.artist-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.main {
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0.085);
+    min-height: 0rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0.5rem;
+    margin: 0.125rem 0rem;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.main::-webkit-scrollbar {
+    display: none;
+}
+
+.main_nav {
+    position: sticky;
+    width: 100%;
+    height: 4rem;
+    top: 0rem;
+    padding: 0rem 2.5rem;
+    box-sizing: border-box;
+    background-color: rgb(18, 18, 18);
+    z-index: 2;
+}
+
+.main_nav a {
+    display: inline-block;
+    height: 2rem;
+    background-color: rgba(255, 255, 255, 0.125);
+    padding: 0rem 1rem;
+    margin: 1rem 0.1rem;
+    border-radius: 3rem;
+    border: none;
+    color: white;
+    line-height: 2rem;
+    text-decoration: none;
+}
+
+.top-bar {
+    margin: 1rem 0rem;
+    padding: 0rem 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 10.25rem);
+    grid-template-rows: repeat(auto-fill, 3rem);
+    gap: 0.5rem;
+}
+
+.top-bar-card {
+    width: 10.25rem;
+    height: 3rem;
+    background-color: rgba(255, 255, 255, 0.145);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    color: white;
+    cursor: pointer;
+}
+
+.top-bar-card h4 {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0rem 1rem;
+}
+
+.top-bar-card img {
+    height: 3rem;
+    vertical-align: middle;
+}
+
+.main-banner {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 2.5rem;
+    align-items: end;
+}
+
+.topic {
+    color: white;
+    text-decoration: none;
+}
+
+.show-all {
+    text-decoration: none;
+    color: rgb(179, 179, 179);
+}
+
+.top-head:hover {
+    text-decoration: underline white;
+}
+
+.card-container {
+    display: flex;
+    overflow-x: auto;
+    flex-shrink: 0;
+    padding: 0rem 0rem 0rem 2.5rem;
+    overflow-y: hidden;
+}
+
+.card-container::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    height: 17rem;
+    width: 12rem;
+    flex-shrink: 0;
+    padding: 0.75rem;
+    box-sizing: border-box;
+    border-radius: 0.75rem;
+    text-decoration: none;
+    color: rgb(179, 179, 179);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.card:hover {
+    background-color: rgba(255, 255, 255, 0.075);
+}
+
+.right-bar {
+    width: 20rem;
+    background-color: rgba(255, 255, 255, 0.085);
+    margin: 0.125rem 0.4rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    position: relative;
+}
+
+.right-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.right-bar-nav {
+    height: 4rem;
+    width: 100%;
+    position: sticky;
+    background-color: rgb(18, 18, 18);
+    padding: 1rem;
+    box-sizing: border-box;
+    border-top-right-radius: 0.5rem;
+    border-top-left-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    top: 0rem;
+    z-index: 3;
+}
+
+.right-head {
+    flex: 1;
+}
+
+.right-btn {
+    margin: 0rem 0.5rem;
+}
+
+.right-bar-nav a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+}
+
+.video-container {
+    position: relative;
+}
+
+.song-detail {
+    position: absolute;
+    bottom: 0.5rem;
+    left: 1rem;
+}
+
+.song-detail h3 {
+    color: white;
+}
+
+.song-detail h5 {
+    color: rgb(179, 179, 179);
+}
+
+video {
+    width: 100%;
+}
+
+.artist-section {
+    display: block;
+    margin: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.065);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+}
+
+.artist-section img {
+    height: 5rem;
+    width: 5rem;
+    border-radius: 50%;
+}
+
+.artist-section h4 {
+    color: white;
+    margin: 1rem 0rem;
+}
+
+.artist-section p {
+    color: rgb(179, 179, 179);
+}
+
+.nav .fa-brands {
+    font-size: 2rem;
+    color: white;
+    padding-left: 1rem;
+}
+
+.search-banner span {
+    color: white;
+}
+
+.search-banner {
+    display: flex;
+    height: 4rem;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 1;
+}
+
+.home-icon {
+    height: 3rem;
+    width: 3rem;
+    border-radius: 50%;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.125);
+    margin: 0px 0.5rem;
+}
+
+.listner-count {
+    width: 9rem;
+    display: inline-block;
+    margin: 0.5rem 3rem 1rem 0rem;
+}
+
+.artist-section .follow {
+    background-color: rgba(0, 0, 0, 0);
+    color: white;
+    padding: 0.5rem 1rem;
+    border: 1px solid rgb(179, 179, 179);
+    border-radius: 1rem;
+    font-weight: 700;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.home-icon span {
+    line-height: 3rem;
+}
+
+.search-bar {
+    width: 30rem;
+    height: 3rem;
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.125);
+    border-radius: 50px;
+    margin: 0px 0.5rem;
+    transition: border 0.3s linear 0s;
+}
+
+.search-bar span {
+    width: 3rem;
+    height: 3rem;
+    text-align: center;
+    line-height: 3rem;
+    color: rgba(255, 255, 255, 0.7);
+    /* background-color:rgba(255,255,255,0); */
+}
+
+.search-bar .search-text {
+    flex: 1;
+    background-color: rgba(255, 255, 255, 0);
+    border: none;
+    border-right: 1px solid;
+    color: white;
+    font-size: 1.02rem;
+}
+
+.search-bar .search-text:focus {
+    outline: none;
+}
+
+.search-bar .search-text::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.search-bar:has(.search-text:focus) {
+    border: 2px white solid;
+}
+
+.tnf-scl:hover {
+    transform: scale(1.01);
+}
+
+.bg-col:hover {
+    background-color: rgba(255, 255, 255, 0.275);
+}
+
+.nav-1btn {
+    background-color: white;
+    color: black;
+    height: 2rem;
+    line-height: 2rem;
+    padding: 0px 10px;
+    border-radius: 20px;
+    font-weight: 900;
+    font-size: 0.75rem;
+    margin: 0px 1.5rem;
+    display: none;
+}
+
+.trans:hover {
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.nav-2btn a {
+    padding: 0px 3px;
+    font-weight: 900;
+    font-size: 0.75rem;
+    margin: 0px 0.1rem;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    display: inline-block;
+    line-height: 3rem;
+}
+
+.nav-2btn {
+    height: 3rem;
+}
+
+.icn {
+    vertical-align: middle;
+    margin: 0.3rem;
+}
+
+.nav-3btn a {
+    padding: 0px 3px;
+    font-weight: 900;
+    font-size: 0.75rem;
+    margin: 0px 0.1rem;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    display: inline-block;
+    line-height: 3rem;
+}
+
+.nav-4btn a {
+    padding: 0px 3px;
+    font-weight: 900;
+    font-size: 0.75rem;
+    margin: 0px 0.1rem;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    display: inline-block;
+    line-height: 3rem;
+}
+
+.profile {
+    height: 3rem;
+    width: 3rem;
+    background-color: rgba(255, 255, 255, 0.125);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.profile a {
+    display: block;
+    height: 2rem;
+}
+
+.profile a img {
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+}
